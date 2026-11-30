@@ -10,16 +10,16 @@ Exam 2 is in class on **Wednesday, Dec 2**. This page tells you what to expect, 
 -   **Content:** **Cumulative.** Lectures 0 to 23, the readings, AEs 01 to 21, and HW 01 to 11. About 30% of the points come from Lectures 0 to 10 and about 70% from Lectures 11 to 23.
 -   **Allowed:** a calculator and **one handwritten sheet of notes** (front and back). No computers, phones, textbooks, or other notes.
 -   **You will not write any code.** Some questions show R code or R output for you to *read* and *interpret*.
--   Every calculation can be done with a basic calculator. No tables or software are needed. If a number is needed (for example a critical value $t^*$ or a p-value), the exam gives it to you.
+-   Every calculation can be done with a basic calculator. No tables or software are needed: any value you would otherwise look up is given to you.
 
 ## Format
 
 | Section | Style                                       | Points  |
 |:--------|:--------------------------------------------|:-------:|
-| A       | Multiple choice                             |   26    |
-| B       | Fill in the blank (choose from a word bank) |   12    |
-| C       | Short answer                                |   42    |
-| D       | Evaluate a response                         |   20    |
+| A       | Multiple choice (18 questions)              |   45    |
+| B       | Fill in the blank (choose from a word bank) |   15    |
+| C       | Short answer                                |   25    |
+| D       | Evaluate a response                         |   15    |
 | **Total** |                                           | **100** |
 
 In Section D, a (fictional) student has written an analysis. You decide whether each numbered claim is correct or incorrect, and fix the ones that are wrong.
@@ -28,10 +28,32 @@ In Section D, a (fictional) student has written an analysis. You decide whether 
 
 You will receive the exam and **blank paper**. This is how to turn it in:
 
-1.  **Write all of your answers on the blank paper, not on the exam.** Label each answer with its question number, for example "C2(b)".
+1.  **Write all of your answers on the blank paper, not on the exam.** Label each answer with its question number, for example "C2(b)". This includes the multiple choice and fill in the blank sections: write "A1: B" or "B1: Power", not a circle on the exam.
 2.  Write your **name on every sheet** of paper, including the exam.
 3.  **Number your sheets** (1, 2, 3, ...) in the **bottom right corner**, so I can read them in the right order.
 4.  **Turn in the exam together with your answer sheets.**
+
+## The instructions on the exam
+
+These are the instructions printed on the front of the exam, word for word. Read them now so there are no surprises on exam day.
+
+::: callout-note
+-   You have **75 minutes**. The exam has four sections and is worth **100 points**.
+-   You may use a **calculator** and **one handwritten sheet of notes** (front and back). No computers, phones, textbooks, or other notes.
+-   You will **not write any code**. When R output or code appears, you only need to read and interpret it.
+-   Every calculation can be done with a basic calculator. No tables or software are needed: any value you would otherwise look up is given to you.
+-   **Show your work.** Partial credit is awarded for correct reasoning, even if the final answer is wrong.
+-   Interpret and explain in complete sentences, in context.
+-   **Write all of your answers on the blank paper you were handed, not on this exam.** Label each answer with its question number (for example, C2(b)).
+-   Write your **name on every sheet** of paper, and **number your sheets** (1, 2, 3, ...) in the **bottom right corner** so that I can read them in order. Turn in this exam together with your answer sheets.
+:::
+
+Each section also has its own short directions:
+
+-   **Section A:** Write the letter of the single best answer on your answer paper (for example, "A1: B"). No justification is needed.
+-   **Section B:** Choose the best answer for each blank from the word bank and write the term on your answer paper next to the question number. A term may be used once, more than once, or not at all.
+-   **Section C:** Show your work. Use full sentences and context for interpretations.
+-   **Section D:** Decide whether each numbered claim is **correct** or **incorrect**. If it is incorrect, explain the mistake and write a corrected version. If it is correct, say so and add a brief reason.
 
 ## What I am looking for
 
@@ -41,7 +63,7 @@ You will receive the exam and **blank paper**. This is how to turn it in:
 
 ## Data sets on the exam
 
-Three real data sets appear on the exam. You do not need to know anything about them beyond what is written here and on the exam itself. The other questions use made-up scenarios that are fully described where they appear.
+Two real data sets appear on the exam. You do not need to know anything about them beyond what is written here and on the exam itself. The other questions use made-up scenarios that are fully described where they appear.
 
 ### `counties`: US counties
 
@@ -55,25 +77,15 @@ The data come from the American Community Survey. Each row is **one county**, in
 | `pci`     | quantitative | Per-capita income in the county, in **thousands of dollars**.    |
 | `mhi`     | quantitative | Mean household income in the county, in **thousands of dollars**. |
 
-### `heb`: grocery stores in San Antonio
-
-Each row is **one store** of a grocery chain, and there are **37 stores** in the data.
-
-| Variable         | Type         | Meaning                                                                      |
-|:-----------------|:-------------|:-----------------------------------------------------------------------------|
-| `inc`            | quantitative | The average household income in the store's zip code, in **thousands of dollars**. Ranges from 34.2 to 135.5. |
-| `Number_Organic` | quantitative | The number of organic products the store stocks.                             |
-
 ### `fr`: the Framingham Heart Study
 
-Each row is **one participant** of a long-running heart health study, with a recorded BMI.
+Each row is **one participant** of a long-running heart health study, and there are **4,221 participants** in the data.
 
 | Variable | Type              | Meaning                                                  |
 |:---------|:------------------|:---------------------------------------------------------|
 | `sysBP`  | quantitative      | Systolic blood pressure, in millimeters of mercury (mmHg). |
 | `age`    | quantitative      | Age in years. Ranges from 32 to 70.                      |
 | `male`   | categorical (0/1) | 1 if the participant is male, 0 if female.               |
-| `BMI`    | quantitative      | Body mass index, in kg/m$^2$. Ranges from 15.5 to 56.8.  |
 
 ## Reading R output
 
@@ -81,8 +93,8 @@ You may see output from R functions that we have used in class. You do not need 
 
 -   `tidy()` from the `broom` package: one row per coefficient, with `estimate`, `std.error`, `statistic`, `p.value`, and sometimes `conf.low` and `conf.high`.
 -   `glance()`: `r.squared`, `sigma`, and the model p-value.
--   `supernova()` and `anova(reduced, full)`: sums of squares, degrees of freedom, the $F$ statistic and its p-value.
--   `predict()` with `interval = "confidence"` or `"prediction"`: `fit`, `lwr`, `upr`.
+-   An ANOVA table: sums of squares, degrees of freedom, the $F$ statistic and its p-value.
+-   Plots of the fitted lines from a model with a categorical predictor.
 -   Residual plots and QQ plots, and tables of VIFs.
 -   `dplyr` code, such as `filter()`, `mutate()`, `group_by()`, and `summarize()`.
 

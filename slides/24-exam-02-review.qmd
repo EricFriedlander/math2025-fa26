@@ -48,22 +48,24 @@ knitr::opts_chunk$set(
 -   **Not allowed:** computers, phones, textbooks, other notes
 -   **Content:** **Cumulative.** Lectures 0-23, the readings, AEs 01-21, and HW 01-11. About **30%** of the points come from Lectures 0-10 and about **70%** from Lectures 11-23.
 -   **You will not write any code.** You may be asked to *read* a short piece of code or *interpret* R output.
--   **Answers go on the blank paper** you are handed, with your name on every sheet and the sheets numbered, just like Exam 1.
+-   **Answers go on the blank paper** you are handed, with your name on every sheet and the sheets numbered, just like Exam 1. This includes multiple choice: write "A1: B", don't circle on the exam.
+-   **Read the exam instructions ahead of time:** they are on the [Exam 2 prep page](../prepare/prep-25.qmd), word for word.
 
 ## Format {.midi}
 
-Same four sections as Exam 1. Show your work: partial credit is real.
+Same four sections as Exam 1, **100 points** in total. Show your work: partial credit is real.
 
-| Section | Style | What it tests |
-|:--|:--|:--|
-| A | Multiple choice | Quick concept checks, and reading short `dplyr` or R output |
-| B | Fill in the blank | Key vocabulary, chosen from a word bank |
-| C | Short answer | Interpreting models and R output, computing by hand |
-| D | Evaluate a response | Diagnosing someone else's statistical reasoning |
+| Section | Style | What it tests | Points |
+|:--|:--|:--|:--:|
+| A | Multiple choice (18 questions) | Quick concept checks, and reading short `dplyr` code | 45 |
+| B | Fill in the blank | Key vocabulary, chosen from a word bank | 15 |
+| C | Short answer | Interpreting models, R output, and plots | 25 |
+| D | Evaluate a response | Diagnosing someone else's statistical reasoning | 15 |
 
 . . .
 
--   Every calculation can be done with a basic calculator. You will not need to look anything up in a table: if a $t^*$, a p-value, or an F probability is needed, the exam will give it to you.
+-   Multiple choice and fill in the blank questions are worth **2.5 points** each.
+-   Every calculation can be done with a basic calculator. No tables or software are needed: any value you would otherwise look up is given to you.
 -   The focus is **understanding**, not memorization or coding. For Section B, make sure you can match each key term in this guide to its definition.
 
 ## How to study {.smaller}
@@ -235,7 +237,7 @@ $$F = \frac{(SSE_{\text{reduced}} - SSE_{\text{full}})\,/\,(\text{number of extr
 
 $$\hat\beta_j \pm t^* \times SE_{\hat\beta_j}, \qquad t^* \text{ from a } t \text{ distribution with } n - p \text{ df}$$
 
--   The exam gives you $t^*$. Width $= 2\,t^*\,SE$. Narrower with more data, less noise, or a **lower** confidence level.
+-   Width $= 2\,t^*\,SE$. Narrower with more data, less noise, or a **lower** confidence level.
 -   **Correct interpretation:** "We are 95% confident that as [x] increases by 1 [unit], [y] changes by [lower] to [upper] [units], on average (holding the other predictors constant)." It is about the *method*: 95% of intervals built this way capture the true parameter.
 -   **Wrong:** "There is a 95% chance the true slope is in *this* interval" (the parameter is fixed, the interval is random).
 -   A CI shows **significance** (does it contain 0?) *and* **size** (compare to a practical threshold, like a break-even).
@@ -273,13 +275,12 @@ $$VIF_j = \frac{1}{1 - R_j^2}, \qquad SE \text{ is inflated by a factor of } \sq
 
 ## R output {.smaller}
 
--   **`dplyr` code and tables of group means:** what rows and columns remain, and how to turn group means into a regression equation.
+-   **`dplyr` code:** what each step does, and which pipeline (in which order) produces the table you want.
 -   **Scatterplots and jitter plots with fitted lines or group means:** residual signs, how a model is represented.
--   **`tidy()` for an MLR:** `estimate`, `std.error`, `statistic`, `p.value` (and `conf.low`, `conf.high`). Write the equation, predict, interpret each coefficient, compute $T$ by hand, and compute a CI given $t^*$.
+-   **`tidy()` for an MLR:** `estimate`, `std.error`, `statistic`, `p.value` (and `conf.low`, `conf.high`). Write the equation, predict, and interpret each coefficient, its $T$ statistic, and its confidence interval.
 -   **`glance()`:** `r.squared`, `sigma` ($\hat\sigma_\epsilon$), `p.value`. Compare models by $R^2$ and $\hat\sigma_\epsilon$.
--   **`supernova()` / ANOVA table:** SSM, SSE, SST, PRE; fill in a missing entry.
--   **`anova(reduced, full)`:** read $F$ and its p-value, find the missing entry, decide whether the extra terms help.
--   **`predict()` with `interval =`:** read `fit`, `lwr`, `upr` and say whether it is a confidence or prediction interval.
+-   **`supernova()` / ANOVA table:** SSM, SSE, SST, PRE, and the $F$ statistic and its p-value.
+-   **Plots of fitted lines by group:** tell an additive model (parallel lines) from an interaction model (lines with different slopes).
 -   **Residual plots, QQ plots, residuals vs. time:** check LINE.
 -   **`vif()` or `cor()` output:** diagnose multicollinearity.
 -   **A histogram of shuffled statistics with a red line:** estimate the p-value.

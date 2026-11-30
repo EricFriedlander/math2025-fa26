@@ -22,6 +22,12 @@ Try the whole practice exam **before** you open the solutions.
 
 -   [{{< fa laptop >}} Exam 2 study guide (slides)](https://ericfriedlander.github.io/math2025-fa26/slides/24-exam-02-review.html)
 
+## Exam logistics and instructions
+
+The prep page explains the exam's format and point values, how to turn in your answers, and the data sets that appear on the exam. It also gives the exam's instructions word for word.
+
+-   [{{< fa book >}} Preparation for Exam 2](https://ericfriedlander.github.io/math2025-fa26/prepare/prep-25.html)
+
 ## WARNING: EXPERIMENTAL - Want more practice? Use an AI tutor
 
 If you finish the practice exam and want more problems, you can paste the prompt below into an AI chat tool (ChatGPT, Gemini, Copilot, Claude, and so on). It tells the tool what is on the exam, what the exam looks like, and how to quiz you.
