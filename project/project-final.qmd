@@ -1,5 +1,5 @@
 ---
-title: "Project 5: Final Submission + Reflection"
+title: "Project 5: Final Paper"
 ---
 
 :::{.callout-important icon=false}
@@ -8,36 +8,52 @@ title: "Project 5: Final Submission + Reflection"
 
 #### Due Date
 
-**Final exam period, December 7-10, 2026 (exact slot TBD)**
+**Thursday, December 10, 2026, at 11:59pm**
 
 #### Where this fits
 
-This is the last step: revise your whole paper. The [poster](project-poster.qmd) is turned in separately and presents the same four sections. See the [project overview](project-overview.qmd) for the full roadmap.
+This is the last step for your paper: polish your full draft into a finished research paper. The [poster](project-poster.qmd) (due Monday, December 7, at 12:30pm) and your [personal reflection](project-reflection.qmd) are turned in separately. See the [project overview](project-overview.qmd) for the full roadmap.
 
 #### Goal
 
-The goal of the final edited project is to turn your draft into a cohesive research paper (Introduction, Methods, Results, Discussion) analyzing your collected Islands data. You may keep the template subsections in the full draft, but the final paper should flow as a single paper with only those four sections and no leftover template subsections.
+The goal of the final paper is to turn your full draft into a single, cohesive research paper with exactly four sections: **Introduction, Methods, Results, and Discussion**.
 
 #### To Turn In
 
-- In your RStudio Project folder, go back to `islands-paper.qmd` and make any changes or additions based on feedback you received.
-- Upload both your `islands-paper.qmd` and the rendered PDF (`islands-paper.pdf`) to Canvas. Every checkpoint requires both files.
-- Personal reflection as a PDF file submitted to Canvas. Everyone submits their own, even if you worked in a group.
+- In your RStudio Project folder, revise `islands-paper.qmd` (the same document you have been building all along).
+- Upload both your `islands-paper.qmd` and the rendered PDF (`islands-paper.pdf`) to Canvas. Groups submit one paper.
+
 :::
 
+## What to do
 
-## Assignment Deliverables
+Start from your [full draft](project-draft.qmd) and the feedback you received on it.
 
-See [project-draft.qmd](project-draft.qmd) for details on the submission of the complete draft of your Islands research project combining all prior components into a unified, publication-style report.
+**You do not need to heavily revise everything.** Most of your writing can stay as it is. Focus on addressing the feedback and making sure everything flows well, from one paragraph to the next and from one section to the next.
 
-## Reflection
+### 1. Remove the smaller subsections
 
-Submit a personal reflection:
+The template you started from laid out the paper with smaller subsections so you could build it one piece at a time. A finished paper does not read like a checklist, so:
 
-- **Personal Reflection (1–2 pages):**  
-  Describe what you learned from the Islands Project.  
-  Address questions such as:
-  - Which parts were most enjoyable or most challenging?  
-  - Which parts connected most to class material?  
-  - Which skills transfer to other contexts?  
-  - What statistical ideas do you want to explore further?
+- **Delete every smaller subsection heading** (the `###` headings): Study design, Participants and sampling, Variables, Sample size, Statistical analysis, and any others you added yourself.
+- Your paper should have only four sections, each with a `##` heading: **Introduction, Methods, Results, and Discussion** (plus your References at the end).
+- Delete any leftover template comments (the `<!-- ... -->` blocks).
+
+### 2. Make it flow
+
+Once the subsection headings are gone, read each section from top to bottom and smooth it into continuous prose:
+
+- Turn any bullet points or one-line fragments into full sentences and paragraphs.
+- Add short transition sentences where one topic ends and the next begins (for example, from how you sampled islanders to which variables you measured).
+- Cut repetition: if the same detail now appears twice in one section, keep it in one place.
+- Make sure the sections connect: the hypothesis in the Introduction is the one you test in Results, and the Discussion answers the research question you asked.
+
+### 3. Final polish
+
+- Everything is in the **past tense**.
+- Numbers (sample size, estimates, p-values) match your final data and are the same everywhere they appear.
+- Every table and figure has a caption and readable axis labels, and is explained in the text (no "naked" plots or tables).
+- The paper has a descriptive title and your name (and your group members' names).
+- `islands-paper.qmd` renders from start to finish with no errors, loading your data inside the document.
+
+Use the [grading rubric](project-rubric.qmd) as a final checklist.

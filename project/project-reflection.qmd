@@ -1,0 +1,34 @@
+---
+title: "Project 5: Personal Reflection"
+---
+
+:::{.callout-important icon=false}
+
+#### Quick Facts
+
+#### Due Date
+
+**Thursday, December 10, 2026, at 11:59pm**
+
+#### Where this fits
+
+The reflection is the last piece of the Islands Project, turned in alongside your [final paper](project-final.qmd). See the [project overview](project-overview.qmd) for the full roadmap.
+
+#### Goal
+
+The goal of the reflection is to step back and think about what you learned from carrying out a research project from start to finish.
+
+#### To Turn In
+
+A personal reflection, **less than one page**, as a PDF file uploaded to Canvas. **Everyone submits their own**, even if you worked in a group.
+
+:::
+
+## Reflection
+
+In less than a page, describe what you learned from the Islands Project. You do not need to answer every question below: pick the ones that matter most to you.
+
+- Which parts were most enjoyable or most challenging?
+- Which parts connected most to class material?
+- Which skills transfer to other contexts?
+- What statistical ideas do you want to explore further?

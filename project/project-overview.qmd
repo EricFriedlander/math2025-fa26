@@ -4,7 +4,7 @@ title: "Project Overview"
 
 # Groups
 
-You may work **alone or in a group of up to three students**: your choice. A group submits one paper, one poster, and one set of checkpoints, with the whole group sharing the grade. Each group member still submits their own [individual reflection](project-final.qmd). If you work in a group, split the work so that everyone contributes to the writing, the data collection, and the analysis, and make sure every member understands the whole project, since poster questions go to everyone. Let me know your group by the Pilot checkpoint (Wednesday, November 4).
+You may work **alone or in a group of up to three students**: your choice. A group submits one paper, one poster, and one set of checkpoints, with the whole group sharing the grade. Each group member still submits their own [individual reflection](project-reflection.qmd). If you work in a group, split the work so that everyone contributes to the writing, the data collection, and the analysis, and make sure every member understands the whole project, since poster questions go to everyone. Let me know your group by the Pilot checkpoint (Wednesday, November 4).
 
 # The End Goal
 
@@ -36,7 +36,9 @@ Note, however, that this may change.
 | [2: Power](project-power.qmd) | Wed Nov 11 | **Methods: Sample size** (power analysis and justification); revise the Introduction | Decide on your sample size and start full data collection |
 | [3: Preliminary Analysis](project-preliminary.qmd) | Wed Nov 18 | **Methods: Statistical analysis** and a first draft of **Results** (summaries, plots, one regression) | Collect most of your data |
 | [4: Full Draft](project-draft.qmd) | Mon Nov 30 | Complete **Results** (final multiple regression model, conditions) and **Discussion** | Finish any remaining data collection (a little is okay) |
-| [5: Final Paper and Poster](project-final.qmd) | Final exam period, Dec 7-10 (exact slot TBD) | Revise the whole paper using feedback; [poster](project-poster.qmd) presenting the four sections; reflection | None |
+| [5a: Poster](project-poster.qmd) | Mon Dec 7, 12:30pm | None (condense the four sections into a [poster](project-poster.qmd)) | None |
+| [5b: Final Paper](project-final.qmd) | Thu Dec 10, 11:59pm | Polish the whole paper using feedback, with only four sections | None |
+| [5c: Reflection](project-reflection.qmd) | Thu Dec 10, 11:59pm | None (individual reflection, less than one page) | None |
 
 Each checkpoint asks for roughly one to two sections' worth of writing, with the sections that depend on your data (Results, Discussion) arriving last. The earlier checkpoints are graded on completeness and feedback, so use them to get comments before the full draft.
 
@@ -60,7 +62,9 @@ The [full draft](project-draft.qmd) is a complete paper: all four sections, with
 
 ## Final Paper, Poster, and Reflection
 
-The [final paper](project-final.qmd) is your revised draft, and a short individual reflection (even if you worked in a group). The [poster](project-poster.qmd) condenses the same four sections into a single page for presentation to your peers.
+The [poster](project-poster.qmd) condenses the four sections of your paper into a single page for presentation to your peers. It is due at 12:30pm on Monday, December 7, the start of the poster session, and a [PowerPoint template](islands-poster-template.pptx) is provided.
+
+The [final paper](project-final.qmd) is your polished draft: remove the smaller template subsections so the paper has only an Introduction, Methods, Results, and Discussion, and make sure it flows. The [personal reflection](project-reflection.qmd) is a short (less than one page) individual reflection, submitted by everyone even if you worked in a group. Both are due Thursday, December 10, at 11:59pm.
 
 A detailed [grading rubric](project-rubric.qmd) is provided to assist you in putting the entire project together.
 
