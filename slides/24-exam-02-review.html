@@ -155,51 +155,59 @@ Prof.&nbsp;Eric Friedlander
 <li><strong>Not allowed:</strong> computers, phones, textbooks, other notes</li>
 <li><strong>Content:</strong> <strong>Cumulative.</strong> Lectures 0-23, the readings, AEs 01-21, and HW 01-11. About <strong>30%</strong> of the points come from Lectures 0-10 and about <strong>70%</strong> from Lectures 11-23.</li>
 <li><strong>You will not write any code.</strong> You may be asked to <em>read</em> a short piece of code or <em>interpret</em> R output.</li>
-<li><strong>Answers go on the blank paper</strong> you are handed, with your name on every sheet and the sheets numbered, just like Exam 1.</li>
+<li><strong>Answers go on the blank paper</strong> you are handed, with your name on every sheet and the sheets numbered, just like Exam 1. This includes multiple choice: write “A1: B”, don’t circle on the exam.</li>
+<li><strong>Read the exam instructions ahead of time:</strong> they are on the <a href="../prepare/prep-25.html">Exam 2 prep page</a>, word for word.</li>
 </ul>
 </section>
 <section id="format" class="slide level2 midi">
 <h2>Format</h2>
-<p>Same four sections as Exam 1. Show your work: partial credit is real.</p>
+<p>Same four sections as Exam 1, <strong>100 points</strong> in total. Show your work: partial credit is real.</p>
 <table class="caption-top">
 <colgroup>
-<col style="width: 33%">
-<col style="width: 33%">
-<col style="width: 33%">
+<col style="width: 23%">
+<col style="width: 23%">
+<col style="width: 23%">
+<col style="width: 30%">
 </colgroup>
 <thead>
 <tr class="header">
 <th style="text-align: left;">Section</th>
 <th style="text-align: left;">Style</th>
 <th style="text-align: left;">What it tests</th>
+<th style="text-align: center;">Points</th>
 </tr>
 </thead>
 <tbody>
 <tr class="odd">
 <td style="text-align: left;">A</td>
-<td style="text-align: left;">Multiple choice</td>
-<td style="text-align: left;">Quick concept checks, and reading short <code>dplyr</code> or R output</td>
+<td style="text-align: left;">Multiple choice (18 questions)</td>
+<td style="text-align: left;">Quick concept checks, and reading short <code>dplyr</code> code</td>
+<td style="text-align: center;">45</td>
 </tr>
 <tr class="even">
 <td style="text-align: left;">B</td>
 <td style="text-align: left;">Fill in the blank</td>
 <td style="text-align: left;">Key vocabulary, chosen from a word bank</td>
+<td style="text-align: center;">15</td>
 </tr>
 <tr class="odd">
 <td style="text-align: left;">C</td>
 <td style="text-align: left;">Short answer</td>
-<td style="text-align: left;">Interpreting models and R output, computing by hand</td>
+<td style="text-align: left;">Interpreting models, R output, and plots</td>
+<td style="text-align: center;">25</td>
 </tr>
 <tr class="even">
 <td style="text-align: left;">D</td>
 <td style="text-align: left;">Evaluate a response</td>
 <td style="text-align: left;">Diagnosing someone else’s statistical reasoning</td>
+<td style="text-align: center;">15</td>
 </tr>
 </tbody>
 </table>
 <div class="fragment">
 <ul>
-<li>Every calculation can be done with a basic calculator. You will not need to look anything up in a table: if a <span class="math inline">\(t^*\)</span>, a p-value, or an F probability is needed, the exam will give it to you.</li>
+<li>Multiple choice and fill in the blank questions are worth <strong>2.5 points</strong> each.</li>
+<li>Every calculation can be done with a basic calculator. No tables or software are needed: any value you would otherwise look up is given to you.</li>
 <li>The focus is <strong>understanding</strong>, not memorization or coding. For Section B, make sure you can match each key term in this guide to its definition.</li>
 </ul>
 </div>
@@ -514,7 +522,7 @@ Prof.&nbsp;Eric Friedlander
 <h2>Lecture 21: confidence intervals</h2>
 <p><span class="math display">\[\hat\beta_j \pm t^* \times SE_{\hat\beta_j}, \qquad t^* \text{ from a } t \text{ distribution with } n - p \text{ df}\]</span></p>
 <ul>
-<li>The exam gives you <span class="math inline">\(t^*\)</span>. Width <span class="math inline">\(= 2\,t^*\,SE\)</span>. Narrower with more data, less noise, or a <strong>lower</strong> confidence level.</li>
+<li>Width <span class="math inline">\(= 2\,t^*\,SE\)</span>. Narrower with more data, less noise, or a <strong>lower</strong> confidence level.</li>
 <li><strong>Correct interpretation:</strong> “We are 95% confident that as [x] increases by 1 [unit], [y] changes by [lower] to [upper] [units], on average (holding the other predictors constant).” It is about the <em>method</em>: 95% of intervals built this way capture the true parameter.</li>
 <li><strong>Wrong:</strong> “There is a 95% chance the true slope is in <em>this</em> interval” (the parameter is fixed, the interval is random).</li>
 <li>A CI shows <strong>significance</strong> (does it contain 0?) <em>and</em> <strong>size</strong> (compare to a practical threshold, like a break-even).</li>
@@ -590,13 +598,12 @@ Prof.&nbsp;Eric Friedlander
 <section id="r-output" class="slide level2 smaller">
 <h2>R output</h2>
 <ul>
-<li><strong><code>dplyr</code> code and tables of group means:</strong> what rows and columns remain, and how to turn group means into a regression equation.</li>
+<li><strong><code>dplyr</code> code:</strong> what each step does, and which pipeline (in which order) produces the table you want.</li>
 <li><strong>Scatterplots and jitter plots with fitted lines or group means:</strong> residual signs, how a model is represented.</li>
-<li><strong><code>tidy()</code> for an MLR:</strong> <code>estimate</code>, <code>std.error</code>, <code>statistic</code>, <code>p.value</code> (and <code>conf.low</code>, <code>conf.high</code>). Write the equation, predict, interpret each coefficient, compute <span class="math inline">\(T\)</span> by hand, and compute a CI given <span class="math inline">\(t^*\)</span>.</li>
+<li><strong><code>tidy()</code> for an MLR:</strong> <code>estimate</code>, <code>std.error</code>, <code>statistic</code>, <code>p.value</code> (and <code>conf.low</code>, <code>conf.high</code>). Write the equation, predict, and interpret each coefficient, its <span class="math inline">\(T\)</span> statistic, and its confidence interval.</li>
 <li><strong><code>glance()</code>:</strong> <code>r.squared</code>, <code>sigma</code> (<span class="math inline">\(\hat\sigma_\epsilon\)</span>), <code>p.value</code>. Compare models by <span class="math inline">\(R^2\)</span> and <span class="math inline">\(\hat\sigma_\epsilon\)</span>.</li>
-<li><strong><code>supernova()</code> / ANOVA table:</strong> SSM, SSE, SST, PRE; fill in a missing entry.</li>
-<li><strong><code>anova(reduced, full)</code>:</strong> read <span class="math inline">\(F\)</span> and its p-value, find the missing entry, decide whether the extra terms help.</li>
-<li><strong><code>predict()</code> with <code>interval =</code>:</strong> read <code>fit</code>, <code>lwr</code>, <code>upr</code> and say whether it is a confidence or prediction interval.</li>
+<li><strong><code>supernova()</code> / ANOVA table:</strong> SSM, SSE, SST, PRE, and the <span class="math inline">\(F\)</span> statistic and its p-value.</li>
+<li><strong>Plots of fitted lines by group:</strong> tell an additive model (parallel lines) from an interaction model (lines with different slopes).</li>
 <li><strong>Residual plots, QQ plots, residuals vs.&nbsp;time:</strong> check LINE.</li>
 <li><strong><code>vif()</code> or <code>cor()</code> output:</strong> diagnose multicollinearity.</li>
 <li><strong>A histogram of shuffled statistics with a red line:</strong> estimate the p-value.</li>

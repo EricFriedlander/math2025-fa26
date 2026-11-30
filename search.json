@@ -114,14 +114,14 @@
     "href": "slides/24-exam-02-review.html#exam-2",
     "title": "Exam 2 Study Guide",
     "section": "Exam 2",
-    "text": "Exam 2\n\nWhen: Wednesday, Dec 2, in class\nLength: 75 minutes\nAllowed: a calculator and one sheet of handwritten notes (front and back)\nNot allowed: computers, phones, textbooks, other notes\nContent: Cumulative. Lectures 0-23, the readings, AEs 01-21, and HW 01-11. About 30% of the points come from Lectures 0-10 and about 70% from Lectures 11-23.\nYou will not write any code. You may be asked to read a short piece of code or interpret R output.\nAnswers go on the blank paper you are handed, with your name on every sheet and the sheets numbered, just like Exam 1."
+    "text": "Exam 2\n\nWhen: Wednesday, Dec 2, in class\nLength: 75 minutes\nAllowed: a calculator and one sheet of handwritten notes (front and back)\nNot allowed: computers, phones, textbooks, other notes\nContent: Cumulative. Lectures 0-23, the readings, AEs 01-21, and HW 01-11. About 30% of the points come from Lectures 0-10 and about 70% from Lectures 11-23.\nYou will not write any code. You may be asked to read a short piece of code or interpret R output.\nAnswers go on the blank paper you are handed, with your name on every sheet and the sheets numbered, just like Exam 1. This includes multiple choice: write “A1: B”, don’t circle on the exam.\nRead the exam instructions ahead of time: they are on the Exam 2 prep page, word for word."
   },
   {
     "objectID": "slides/24-exam-02-review.html#format",
     "href": "slides/24-exam-02-review.html#format",
     "title": "Exam 2 Study Guide",
     "section": "Format",
-    "text": "Format\nSame four sections as Exam 1. Show your work: partial credit is real.\n\n\n\n\n\n\n\n\nSection\nStyle\nWhat it tests\n\n\n\n\nA\nMultiple choice\nQuick concept checks, and reading short dplyr or R output\n\n\nB\nFill in the blank\nKey vocabulary, chosen from a word bank\n\n\nC\nShort answer\nInterpreting models and R output, computing by hand\n\n\nD\nEvaluate a response\nDiagnosing someone else’s statistical reasoning\n\n\n\n\n\nEvery calculation can be done with a basic calculator. You will not need to look anything up in a table: if a \\(t^*\\), a p-value, or an F probability is needed, the exam will give it to you.\nThe focus is understanding, not memorization or coding. For Section B, make sure you can match each key term in this guide to its definition."
+    "text": "Format\nSame four sections as Exam 1, 100 points in total. Show your work: partial credit is real.\n\n\n\n\n\n\n\n\n\nSection\nStyle\nWhat it tests\nPoints\n\n\n\n\nA\nMultiple choice (18 questions)\nQuick concept checks, and reading short dplyr code\n45\n\n\nB\nFill in the blank\nKey vocabulary, chosen from a word bank\n15\n\n\nC\nShort answer\nInterpreting models, R output, and plots\n25\n\n\nD\nEvaluate a response\nDiagnosing someone else’s statistical reasoning\n15\n\n\n\n\n\nMultiple choice and fill in the blank questions are worth 2.5 points each.\nEvery calculation can be done with a basic calculator. No tables or software are needed: any value you would otherwise look up is given to you.\nThe focus is understanding, not memorization or coding. For Section B, make sure you can match each key term in this guide to its definition."
   },
   {
     "objectID": "slides/24-exam-02-review.html#how-to-study",
@@ -219,7 +219,7 @@
     "href": "slides/24-exam-02-review.html#lecture-21-confidence-intervals",
     "title": "Exam 2 Study Guide",
     "section": "Lecture 21: confidence intervals",
-    "text": "Lecture 21: confidence intervals\n\\[\\hat\\beta_j \\pm t^* \\times SE_{\\hat\\beta_j}, \\qquad t^* \\text{ from a } t \\text{ distribution with } n - p \\text{ df}\\]\n\nThe exam gives you \\(t^*\\). Width \\(= 2\\,t^*\\,SE\\). Narrower with more data, less noise, or a lower confidence level.\nCorrect interpretation: “We are 95% confident that as [x] increases by 1 [unit], [y] changes by [lower] to [upper] [units], on average (holding the other predictors constant).” It is about the method: 95% of intervals built this way capture the true parameter.\nWrong: “There is a 95% chance the true slope is in this interval” (the parameter is fixed, the interval is random).\nA CI shows significance (does it contain 0?) and size (compare to a practical threshold, like a break-even).\nConfidence interval (for the mean response at given \\(x\\)) vs. prediction interval (for a new individual response). The prediction interval is always wider. As \\(n\\) grows the CI shrinks toward zero width, but the PI cannot get narrower than about \\(\\pm 2\\hat\\sigma_\\epsilon\\).\nR output: tidy(conf.int = TRUE) adds conf.low, conf.high.\nR output: predict(..., interval = ...) gives fit, lwr, upr."
+    "text": "Lecture 21: confidence intervals\n\\[\\hat\\beta_j \\pm t^* \\times SE_{\\hat\\beta_j}, \\qquad t^* \\text{ from a } t \\text{ distribution with } n - p \\text{ df}\\]\n\nWidth \\(= 2\\,t^*\\,SE\\). Narrower with more data, less noise, or a lower confidence level.\nCorrect interpretation: “We are 95% confident that as [x] increases by 1 [unit], [y] changes by [lower] to [upper] [units], on average (holding the other predictors constant).” It is about the method: 95% of intervals built this way capture the true parameter.\nWrong: “There is a 95% chance the true slope is in this interval” (the parameter is fixed, the interval is random).\nA CI shows significance (does it contain 0?) and size (compare to a practical threshold, like a break-even).\nConfidence interval (for the mean response at given \\(x\\)) vs. prediction interval (for a new individual response). The prediction interval is always wider. As \\(n\\) grows the CI shrinks toward zero width, but the PI cannot get narrower than about \\(\\pm 2\\hat\\sigma_\\epsilon\\).\nR output: tidy(conf.int = TRUE) adds conf.low, conf.high.\nR output: predict(..., interval = ...) gives fit, lwr, upr."
   },
   {
     "objectID": "slides/24-exam-02-review.html#lecture-22-conditions-line",
@@ -240,7 +240,7 @@
     "href": "slides/24-exam-02-review.html#r-output",
     "title": "Exam 2 Study Guide",
     "section": "R output",
-    "text": "R output\n\ndplyr code and tables of group means: what rows and columns remain, and how to turn group means into a regression equation.\nScatterplots and jitter plots with fitted lines or group means: residual signs, how a model is represented.\ntidy() for an MLR: estimate, std.error, statistic, p.value (and conf.low, conf.high). Write the equation, predict, interpret each coefficient, compute \\(T\\) by hand, and compute a CI given \\(t^*\\).\nglance(): r.squared, sigma (\\(\\hat\\sigma_\\epsilon\\)), p.value. Compare models by \\(R^2\\) and \\(\\hat\\sigma_\\epsilon\\).\nsupernova() / ANOVA table: SSM, SSE, SST, PRE; fill in a missing entry.\nanova(reduced, full): read \\(F\\) and its p-value, find the missing entry, decide whether the extra terms help.\npredict() with interval =: read fit, lwr, upr and say whether it is a confidence or prediction interval.\nResidual plots, QQ plots, residuals vs. time: check LINE.\nvif() or cor() output: diagnose multicollinearity.\nA histogram of shuffled statistics with a red line: estimate the p-value."
+    "text": "R output\n\ndplyr code: what each step does, and which pipeline (in which order) produces the table you want.\nScatterplots and jitter plots with fitted lines or group means: residual signs, how a model is represented.\ntidy() for an MLR: estimate, std.error, statistic, p.value (and conf.low, conf.high). Write the equation, predict, and interpret each coefficient, its \\(T\\) statistic, and its confidence interval.\nglance(): r.squared, sigma (\\(\\hat\\sigma_\\epsilon\\)), p.value. Compare models by \\(R^2\\) and \\(\\hat\\sigma_\\epsilon\\).\nsupernova() / ANOVA table: SSM, SSE, SST, PRE, and the \\(F\\) statistic and its p-value.\nPlots of fitted lines by group: tell an additive model (parallel lines) from an interaction model (lines with different slopes).\nResidual plots, QQ plots, residuals vs. time: check LINE.\nvif() or cor() output: diagnose multicollinearity.\nA histogram of shuffled statistics with a red line: estimate the p-value."
   },
   {
     "objectID": "slides/24-exam-02-review.html#concepts",
@@ -2509,21 +2509,28 @@
     "href": "prepare/prep-25.html#logistics",
     "title": "Preparation for Exam 2",
     "section": "Logistics",
-    "text": "Logistics\n\nLength: 75 minutes. The exam is worth 100 points.\nContent: Cumulative. Lectures 0 to 23, the readings, AEs 01 to 21, and HW 01 to 11. About 30% of the points come from Lectures 0 to 10 and about 70% from Lectures 11 to 23.\nAllowed: a calculator and one handwritten sheet of notes (front and back). No computers, phones, textbooks, or other notes.\nYou will not write any code. Some questions show R code or R output for you to read and interpret.\nEvery calculation can be done with a basic calculator. No tables or software are needed. If a number is needed (for example a critical value \\(t^*\\) or a p-value), the exam gives it to you."
+    "text": "Logistics\n\nLength: 75 minutes. The exam is worth 100 points.\nContent: Cumulative. Lectures 0 to 23, the readings, AEs 01 to 21, and HW 01 to 11. About 30% of the points come from Lectures 0 to 10 and about 70% from Lectures 11 to 23.\nAllowed: a calculator and one handwritten sheet of notes (front and back). No computers, phones, textbooks, or other notes.\nYou will not write any code. Some questions show R code or R output for you to read and interpret.\nEvery calculation can be done with a basic calculator. No tables or software are needed: any value you would otherwise look up is given to you."
   },
   {
     "objectID": "prepare/prep-25.html#format",
     "href": "prepare/prep-25.html#format",
     "title": "Preparation for Exam 2",
     "section": "Format",
-    "text": "Format\n\n\n\nSection\nStyle\nPoints\n\n\n\n\nA\nMultiple choice\n26\n\n\nB\nFill in the blank (choose from a word bank)\n12\n\n\nC\nShort answer\n42\n\n\nD\nEvaluate a response\n20\n\n\nTotal\n\n100\n\n\n\nIn Section D, a (fictional) student has written an analysis. You decide whether each numbered claim is correct or incorrect, and fix the ones that are wrong."
+    "text": "Format\n\n\n\nSection\nStyle\nPoints\n\n\n\n\nA\nMultiple choice (18 questions)\n45\n\n\nB\nFill in the blank (choose from a word bank)\n15\n\n\nC\nShort answer\n25\n\n\nD\nEvaluate a response\n15\n\n\nTotal\n\n100\n\n\n\nIn Section D, a (fictional) student has written an analysis. You decide whether each numbered claim is correct or incorrect, and fix the ones that are wrong."
   },
   {
     "objectID": "prepare/prep-25.html#how-the-exam-will-be-handed-out",
     "href": "prepare/prep-25.html#how-the-exam-will-be-handed-out",
     "title": "Preparation for Exam 2",
     "section": "How the exam will be handed out",
-    "text": "How the exam will be handed out\nYou will receive the exam and blank paper. This is how to turn it in:\n\nWrite all of your answers on the blank paper, not on the exam. Label each answer with its question number, for example “C2(b)”.\nWrite your name on every sheet of paper, including the exam.\nNumber your sheets (1, 2, 3, …) in the bottom right corner, so I can read them in the right order.\nTurn in the exam together with your answer sheets."
+    "text": "How the exam will be handed out\nYou will receive the exam and blank paper. This is how to turn it in:\n\nWrite all of your answers on the blank paper, not on the exam. Label each answer with its question number, for example “C2(b)”. This includes the multiple choice and fill in the blank sections: write “A1: B” or “B1: Power”, not a circle on the exam.\nWrite your name on every sheet of paper, including the exam.\nNumber your sheets (1, 2, 3, …) in the bottom right corner, so I can read them in the right order.\nTurn in the exam together with your answer sheets."
+  },
+  {
+    "objectID": "prepare/prep-25.html#the-instructions-on-the-exam",
+    "href": "prepare/prep-25.html#the-instructions-on-the-exam",
+    "title": "Preparation for Exam 2",
+    "section": "The instructions on the exam",
+    "text": "The instructions on the exam\nThese are the instructions printed on the front of the exam, word for word. Read them now so there are no surprises on exam day.\n\n\n\n\n\n\nNote\n\n\n\n\nYou have 75 minutes. The exam has four sections and is worth 100 points.\nYou may use a calculator and one handwritten sheet of notes (front and back). No computers, phones, textbooks, or other notes.\nYou will not write any code. When R output or code appears, you only need to read and interpret it.\nEvery calculation can be done with a basic calculator. No tables or software are needed: any value you would otherwise look up is given to you.\nShow your work. Partial credit is awarded for correct reasoning, even if the final answer is wrong.\nInterpret and explain in complete sentences, in context.\nWrite all of your answers on the blank paper you were handed, not on this exam. Label each answer with its question number (for example, C2(b)).\nWrite your name on every sheet of paper, and number your sheets (1, 2, 3, …) in the bottom right corner so that I can read them in order. Turn in this exam together with your answer sheets.\n\n\n\nEach section also has its own short directions:\n\nSection A: Write the letter of the single best answer on your answer paper (for example, “A1: B”). No justification is needed.\nSection B: Choose the best answer for each blank from the word bank and write the term on your answer paper next to the question number. A term may be used once, more than once, or not at all.\nSection C: Show your work. Use full sentences and context for interpretations.\nSection D: Decide whether each numbered claim is correct or incorrect. If it is incorrect, explain the mistake and write a corrected version. If it is correct, say so and add a brief reason."
   },
   {
     "objectID": "prepare/prep-25.html#what-i-am-looking-for",
@@ -2537,14 +2544,14 @@
     "href": "prepare/prep-25.html#data-sets-on-the-exam",
     "title": "Preparation for Exam 2",
     "section": "Data sets on the exam",
-    "text": "Data sets on the exam\nThree real data sets appear on the exam. You do not need to know anything about them beyond what is written here and on the exam itself. The other questions use made-up scenarios that are fully described where they appear.\n\ncounties: US counties\nThe data come from the American Community Survey. Each row is one county, in a sample of 600 US counties.\n\n\n\n\n\n\n\n\nVariable\nType\nMeaning\n\n\n\n\nstate\ncategorical\nThe state the county is in.\n\n\npop\nquantitative\nThe county’s population.\n\n\npoverty\nquantitative\nThe percent of the county’s residents who live below the poverty line.\n\n\npci\nquantitative\nPer-capita income in the county, in thousands of dollars.\n\n\nmhi\nquantitative\nMean household income in the county, in thousands of dollars.\n\n\n\n\n\nheb: grocery stores in San Antonio\nEach row is one store of a grocery chain, and there are 37 stores in the data.\n\n\n\n\n\n\n\n\nVariable\nType\nMeaning\n\n\n\n\ninc\nquantitative\nThe average household income in the store’s zip code, in thousands of dollars. Ranges from 34.2 to 135.5.\n\n\nNumber_Organic\nquantitative\nThe number of organic products the store stocks.\n\n\n\n\n\nfr: the Framingham Heart Study\nEach row is one participant of a long-running heart health study, with a recorded BMI.\n\n\n\n\n\n\n\n\nVariable\nType\nMeaning\n\n\n\n\nsysBP\nquantitative\nSystolic blood pressure, in millimeters of mercury (mmHg).\n\n\nage\nquantitative\nAge in years. Ranges from 32 to 70.\n\n\nmale\ncategorical (0/1)\n1 if the participant is male, 0 if female.\n\n\nBMI\nquantitative\nBody mass index, in kg/m\\(^2\\). Ranges from 15.5 to 56.8."
+    "text": "Data sets on the exam\nTwo real data sets appear on the exam. You do not need to know anything about them beyond what is written here and on the exam itself. The other questions use made-up scenarios that are fully described where they appear.\n\ncounties: US counties\nThe data come from the American Community Survey. Each row is one county, in a sample of 600 US counties.\n\n\n\n\n\n\n\n\nVariable\nType\nMeaning\n\n\n\n\nstate\ncategorical\nThe state the county is in.\n\n\npop\nquantitative\nThe county’s population.\n\n\npoverty\nquantitative\nThe percent of the county’s residents who live below the poverty line.\n\n\npci\nquantitative\nPer-capita income in the county, in thousands of dollars.\n\n\nmhi\nquantitative\nMean household income in the county, in thousands of dollars.\n\n\n\n\n\nfr: the Framingham Heart Study\nEach row is one participant of a long-running heart health study, and there are 4,221 participants in the data.\n\n\n\n\n\n\n\n\nVariable\nType\nMeaning\n\n\n\n\nsysBP\nquantitative\nSystolic blood pressure, in millimeters of mercury (mmHg).\n\n\nage\nquantitative\nAge in years. Ranges from 32 to 70.\n\n\nmale\ncategorical (0/1)\n1 if the participant is male, 0 if female."
   },
   {
     "objectID": "prepare/prep-25.html#reading-r-output",
     "href": "prepare/prep-25.html#reading-r-output",
     "title": "Preparation for Exam 2",
     "section": "Reading R output",
-    "text": "Reading R output\nYou may see output from R functions that we have used in class. You do not need to run anything, but you should be able to read these:\n\ntidy() from the broom package: one row per coefficient, with estimate, std.error, statistic, p.value, and sometimes conf.low and conf.high.\nglance(): r.squared, sigma, and the model p-value.\nsupernova() and anova(reduced, full): sums of squares, degrees of freedom, the \\(F\\) statistic and its p-value.\npredict() with interval = \"confidence\" or \"prediction\": fit, lwr, upr.\nResidual plots and QQ plots, and tables of VIFs.\ndplyr code, such as filter(), mutate(), group_by(), and summarize()."
+    "text": "Reading R output\nYou may see output from R functions that we have used in class. You do not need to run anything, but you should be able to read these:\n\ntidy() from the broom package: one row per coefficient, with estimate, std.error, statistic, p.value, and sometimes conf.low and conf.high.\nglance(): r.squared, sigma, and the model p-value.\nAn ANOVA table: sums of squares, degrees of freedom, the \\(F\\) statistic and its p-value.\nPlots of the fitted lines from a model with a categorical predictor.\nResidual plots and QQ plots, and tables of VIFs.\ndplyr code, such as filter(), mutate(), group_by(), and summarize()."
   },
   {
     "objectID": "prepare/prep-25.html#how-to-prepare",
@@ -3140,6 +3147,13 @@
     "title": "AE 24: Exam 2 Practice",
     "section": "Study guide",
     "text": "Study guide\n\n Exam 2 study guide (slides)"
+  },
+  {
+    "objectID": "ae/ae-24-exam02.html#exam-logistics-and-instructions",
+    "href": "ae/ae-24-exam02.html#exam-logistics-and-instructions",
+    "title": "AE 24: Exam 2 Practice",
+    "section": "Exam logistics and instructions",
+    "text": "Exam logistics and instructions\nThe prep page explains the exam’s format and point values, how to turn in your answers, and the data sets that appear on the exam. It also gives the exam’s instructions word for word.\n\n Preparation for Exam 2"
   },
   {
     "objectID": "ae/ae-24-exam02.html#warning-experimental---want-more-practice-use-an-ai-tutor",
