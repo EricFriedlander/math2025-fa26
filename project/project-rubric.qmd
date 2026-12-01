@@ -12,8 +12,8 @@ This rubric outlines the evaluation criteria for the **Islands Research Project*
 |------------|---------|
 | Final Project | **45%** |
 | Interim Assignments (Complete/Detailed) | **30%** |
-| Poster Presentation | **10%** |
-| Individual Reflection | **15%** |
+| Poster Presentation | **15%** |
+| Individual Reflection | **10%** |
 
 ## Rubric for Grading the Final Project
 

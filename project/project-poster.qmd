@@ -20,7 +20,7 @@ The goal of this assignment is to present your study and results in a clear, con
 
 #### To Turn In
 
-Your poster as a **PDF** uploaded to Canvas by 12:30pm on Monday, December 7. Groups submit one poster.
+Your poster as a **PDF** uploaded to [Canvas](https://cofi.instructure.com/courses/18743/assignments/245472) by 12:30pm on Monday, December 7. Groups submit one poster.
 
 :::
 
@@ -41,7 +41,7 @@ If you do use the template:
 - Paste your key plot into the figure box.
 - Present your regression model in the table provided: type in your rounded estimates, confidence intervals, and p-values, and add or delete rows to match your model. **Do not copy and paste raw R output** onto your poster.
 - Keep the text large (body text no smaller than about 28pt) and use short phrases, not paragraphs.
-- Export the finished poster as a PDF (File > Save As or Export > PDF in PowerPoint, File > Download > PDF in Google Slides) and upload that PDF to Canvas.
+- Export the finished poster as a PDF (File > Save As or Export > PDF in PowerPoint, File > Download > PDF in Google Slides) and upload that PDF to [Canvas](https://cofi.instructure.com/courses/18743/assignments/245472).
 
 ## Making a good poster
 

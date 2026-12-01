@@ -21,7 +21,7 @@ The goal of the final paper is to turn your full draft into a single, cohesive r
 #### To Turn In
 
 - In your RStudio Project folder, revise `islands-paper.qmd` (the same document you have been building all along).
-- Upload both your `islands-paper.qmd` and the rendered PDF (`islands-paper.pdf`) to Canvas. Groups submit one paper.
+- Upload both your `islands-paper.qmd` and the rendered PDF (`islands-paper.pdf`) to [Canvas](https://cofi.instructure.com/courses/18743/assignments/245471). Groups submit one paper.
 
 :::
 
