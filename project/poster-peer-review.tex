@@ -1,0 +1,81 @@
+% Printable peer review form for the poster session (print double-sided).
+% Criteria mirror project/poster-rubric.qmd: keep the two in sync.
+% Build: pdflatex poster-peer-review.tex
+\documentclass[12pt]{article}
+\usepackage[letterpaper,margin=0.7in]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage[sfdefault]{atkinson}
+\usepackage{array,enumitem}
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+\newcommand{\heading}[1]{\vspace{1.2em}{\large\bfseries #1}\par\vspace{0.3em}}
+\newcolumntype{G}{>{\centering\arraybackslash}m{0.72in}}
+
+\begin{document}
+
+% ---------- Front ----------
+{\LARGE\bfseries Poster Peer Review}\par
+\vspace{0.3em}
+MATH 2025: Multiple Regression Analysis, Fall 2026
+
+\vspace{2em}
+{\large\bfseries Your name:} \hrulefill
+
+\vspace{1.5em}
+Rate each poster presentation on every criterion using a scale of 1 to 5, and
+record your scores in the grid on the back. Write each group's name at the top of
+its column.
+
+\begin{center}
+\textbf{1} = strongly disagree \qquad \textbf{3} = neutral \qquad \textbf{5} = strongly agree
+\end{center}
+
+\heading{Poster Organization}
+\begin{enumerate}[itemsep=0.5em]
+  \item Poster presentation is easy to follow.
+  \item Graphics or other visuals on the poster enhance the oral description.
+\end{enumerate}
+
+\heading{Presentation Content}
+\begin{enumerate}[itemsep=0.5em,resume]
+  \item Question or hypothesis being addressed is stated clearly.
+  \item A model answering the research question is presented and analyzed using
+        content from class.
+  \item The model selected and the inferential techniques applied are appropriate
+        for the problem being addressed.
+  \item Content is easy to understand.
+  \item There is enough detail about methods for me to understand the results.
+  \item Results are stated clearly.
+\end{enumerate}
+
+\heading{Question and Answer}
+\begin{enumerate}[itemsep=0.5em,resume]
+  \item Presenter's response to questions demonstrated knowledge of subject matter.
+  \item Presenter's response to questions demonstrated knowledge of the
+        statistical approach taken with the project.
+\end{enumerate}
+
+\newpage
+
+% ---------- Back ----------
+{\large\bfseries Scores}\quad (1 = strongly disagree, 3 = neutral, 5 = strongly agree)
+
+\vspace{1em}
+\setlength{\tabcolsep}{3pt}
+\newcommand{\criterion}[2]{\textbf{#1.} #2 & & & & & & \rule[-0.28in]{0pt}{0.66in}\\ \hline}
+\begin{tabular}{|>{\raggedright\arraybackslash}m{1.9in}|G|G|G|G|G|G|@{}m{0pt}@{}}
+\hline
+\textbf{Group name} & & & & & & \rule[-0.55in]{0pt}{1.2in}\\ \hline
+\criterion{1}{Easy to follow}
+\criterion{2}{Visuals enhance description}
+\criterion{3}{Question stated clearly}
+\criterion{4}{Model presented and analyzed}
+\criterion{5}{Model and inference appropriate}
+\criterion{6}{Content easy to understand}
+\criterion{7}{Enough detail on methods}
+\criterion{8}{Results stated clearly}
+\criterion{9}{Q\&A: subject matter}
+\criterion{10}{Q\&A: statistical approach}
+\end{tabular}
+
+\end{document}
